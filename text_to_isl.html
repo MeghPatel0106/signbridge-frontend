@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text/Speech To Sign | SignBridge</title>
+    <link rel="stylesheet" href="static/style.css?v=5">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Mobile Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Left Sidebar -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h1 class="sidebar-logo">SignBridge</h1>
+            <p class="sidebar-tagline">Bridging Silence & Speech</p>
+            <button class="sidebar-close" id="sidebarClose">✕</button>
+        </div>
+
+        <ul class="nav-menu">
+            <li class="nav-item">
+                <a href="index.html" class="nav-link">
+                    <span class="nav-icon">📷</span>
+                    <span class="nav-text">Sign-Recognition</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="isl_keyboard.html" class="nav-link">
+                    <span class="nav-icon">⌨️</span>
+                    <span class="nav-text">ISL Keyboard</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="text_to_isl.html" class="nav-link active">
+                    <span class="nav-icon">✍️</span>
+                    <span class="nav-text">Text/Speech To Sign</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="history.html" class="nav-link">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-text">History</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="tutorial.html" class="nav-link">
+                    <span class="nav-icon">📚</span>
+                    <span class="nav-text">Tutorial</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+        <header class="page-header">
+            <button class="hamburger-btn" id="hamburgerBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="header-content">
+                <h1 class="page-title">Text/Speech To Sign</h1>
+                <p class="page-subtitle">Convert text or speech into Indian Sign Language gestures</p>
+            </div>
+        </header>
+
+        <main class="page-content">
+            <div class="content-card">
+                <div class="input-section">
+                    <div class="input-group">
+                        <label for="text-input">Enter Text or Speech</label>
+                        <input type="text" id="text-input" placeholder="Type your message here...">
+                    </div>
+
+                    <!-- Voice Input Section -->
+                    <div class="voice-input-section">
+                        <select id="voiceLanguage"
+                            style="padding: 10px; border-radius: 8px; border: 2px solid #e2e8f0; font-size: 1rem;">
+                            <option value="en-IN">English</option>
+                            <option value="hi-IN">Hindi (हिंदी)</option>
+                        </select>
+                        <button id="btn-voice-input" class="btn secondary">
+                            <span class="btn-icon">🎤</span> <span id="voice-btn-text">Start Voice Input</span>
+                        </button>
+                    </div>
+
+                    <div class="primary-actions">
+                        <button id="btn-show-gesture" class="btn primary large">
+                            <span class="btn-icon">🤟</span> Show ISL Gesture
+                        </button>
+                    </div>
+                </div>
+
+                <div class="video-container">
+                    <div class="video-placeholder output-video" id="isl-player-placeholder">
+                        <div class="placeholder-content">
+                            <span class="icon">▶️</span>
+                            <p>ISL Gesture Video Player</p>
+                            <p class="hint">Enter text and click "Show ISL Gesture"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="static/script.js?v=6"></script>
+</body>
+
+</html>

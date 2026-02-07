@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISL Keyboard | SignBridge</title>
+    <link rel="stylesheet" href="static/style.css?v=5">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Mobile Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Left Sidebar -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h1 class="sidebar-logo">SignBridge</h1>
+            <p class="sidebar-tagline">Bridging Silence & Speech</p>
+            <button class="sidebar-close" id="sidebarClose">✕</button>
+        </div>
+
+        <ul class="nav-menu">
+            <li class="nav-item">
+                <a href="index.html" class="nav-link">
+                    <span class="nav-icon">📷</span>
+                    <span class="nav-text">Sign-Recognition</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="isl_keyboard.html" class="nav-link active">
+                    <span class="nav-icon">⌨️</span>
+                    <span class="nav-text">ISL Keyboard</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="text_to_isl.html" class="nav-link">
+                    <span class="nav-icon">✍️</span>
+                    <span class="nav-text">Text/Speech To Sign</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="history.html" class="nav-link">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-text">History</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="tutorial.html" class="nav-link">
+                    <span class="nav-icon">📚</span>
+                    <span class="nav-text">Tutorial</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+        <header class="page-header">
+            <button class="hamburger-btn" id="hamburgerBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="header-content">
+                <h1 class="page-title">ISL Keyboard</h1>
+                <p class="page-subtitle">Form sentences by clicking ISL sign images — No camera required</p>
+            </div>
+        </header>
+
+        <main class="page-content">
+            <div class="content-card">
+                <!-- ISL Keyboard Grid -->
+                <div class="isl-keyboard-section">
+                    <h3 class="section-label">Click a letter to add it to your sentence</h3>
+                    <div class="isl-keyboard-grid" id="islKeyboardGrid">
+                        <button type="button" class="isl-key-btn" data-letter="A" title="Add 'A'">
+                            <img src="images/A.jpg" alt="ISL Sign for A" loading="lazy">
+                            <span class="key-label">A</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="B" title="Add 'B'">
+                            <img src="images/B.jpg" alt="ISL Sign for B" loading="lazy">
+                            <span class="key-label">B</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="C" title="Add 'C'">
+                            <img src="images/C.jpg" alt="ISL Sign for C" loading="lazy">
+                            <span class="key-label">C</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="D" title="Add 'D'">
+                            <img src="images/D.jpg" alt="ISL Sign for D" loading="lazy">
+                            <span class="key-label">D</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="E" title="Add 'E'">
+                            <img src="images/E.jpg" alt="ISL Sign for E" loading="lazy">
+                            <span class="key-label">E</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="F" title="Add 'F'">
+                            <img src="images/F.jpg" alt="ISL Sign for F" loading="lazy">
+                            <span class="key-label">F</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="G" title="Add 'G'">
+                            <img src="images/G.jpg" alt="ISL Sign for G" loading="lazy">
+                            <span class="key-label">G</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="H" title="Add 'H'">
+                            <img src="images/H.jpg" alt="ISL Sign for H" loading="lazy">
+                            <span class="key-label">H</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="I" title="Add 'I'">
+                            <img src="images/I.jpg" alt="ISL Sign for I" loading="lazy">
+                            <span class="key-label">I</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="J" title="Add 'J'">
+                            <img src="images/J.jpg" alt="ISL Sign for J" loading="lazy">
+                            <span class="key-label">J</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="K" title="Add 'K'">
+                            <img src="images/K.jpg" alt="ISL Sign for K" loading="lazy">
+                            <span class="key-label">K</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="L" title="Add 'L'">
+                            <img src="images/L.jpg" alt="ISL Sign for L" loading="lazy">
+                            <span class="key-label">L</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="M" title="Add 'M'">
+                            <img src="images/M.jpg" alt="ISL Sign for M" loading="lazy">
+                            <span class="key-label">M</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="N" title="Add 'N'">
+                            <img src="images/N.jpg" alt="ISL Sign for N" loading="lazy">
+                            <span class="key-label">N</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="O" title="Add 'O'">
+                            <img src="images/O.jpg" alt="ISL Sign for O" loading="lazy">
+                            <span class="key-label">O</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="P" title="Add 'P'">
+                            <img src="images/P.jpg" alt="ISL Sign for P" loading="lazy">
+                            <span class="key-label">P</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="Q" title="Add 'Q'">
+                            <img src="images/Q.jpg" alt="ISL Sign for Q" loading="lazy">
+                            <span class="key-label">Q</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="R" title="Add 'R'">
+                            <img src="images/R.jpg" alt="ISL Sign for R" loading="lazy">
+                            <span class="key-label">R</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="S" title="Add 'S'">
+                            <img src="images/S.jpg" alt="ISL Sign for S" loading="lazy">
+                            <span class="key-label">S</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="T" title="Add 'T'">
+                            <img src="images/T.jpg" alt="ISL Sign for T" loading="lazy">
+                            <span class="key-label">T</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="U" title="Add 'U'">
+                            <img src="images/U.jpg" alt="ISL Sign for U" loading="lazy">
+                            <span class="key-label">U</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="V" title="Add 'V'">
+                            <img src="images/V.jpg" alt="ISL Sign for V" loading="lazy">
+                            <span class="key-label">V</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="W" title="Add 'W'">
+                            <img src="images/W.jpg" alt="ISL Sign for W" loading="lazy">
+                            <span class="key-label">W</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="X" title="Add 'X'">
+                            <img src="images/X.jpg" alt="ISL Sign for X" loading="lazy">
+                            <span class="key-label">X</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="Y" title="Add 'Y'">
+                            <img src="images/Y.jpg" alt="ISL Sign for Y" loading="lazy">
+                            <span class="key-label">Y</span>
+                        </button>
+                        <button type="button" class="isl-key-btn" data-letter="Z" title="Add 'Z'">
+                            <img src="images/Z.jpg" alt="ISL Sign for Z" loading="lazy">
+                            <span class="key-label">Z</span>
+                        </button>
+                    </div>
+
+                    <!-- Special Keys -->
+                    <div class="special-keys">
+                        <button type="button" id="islSpaceBtn" class="btn primary">
+                            <span class="btn-icon">␣</span> SPACE
+                        </button>
+                        <button type="button" id="islBackspaceBtn" class="btn primary">
+                            <span class="btn-icon">⌫</span> BACKSPACE
+                        </button>
+                        <button type="button" id="islClearBtn" class="btn danger">
+                            <span class="btn-icon">🗑️</span> CLEAR
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Output Section -->
+                <div class="controls-section">
+                    <div class="output-group">
+                        <label for="islStoredSentence">Formed Sentence</label>
+                        <textarea id="islStoredSentence" readonly
+                            placeholder="Click letters above to form your sentence..."></textarea>
+                    </div>
+
+                    <div class="output-group">
+                        <label>Language Translation</label>
+                        <div style="display: flex; gap: 10px; margin-bottom: 10px;">
+                            <select id="islLanguageSelect"
+                                style="flex: 1; padding: 10px; border-radius: 8px; border: 2px solid #e2e8f0; font-size: 1rem;">
+                                <option value="en">English (Default)</option>
+                                <option value="hi">Hindi (हिंदी)</option>
+                            </select>
+                            <button id="islTranslateBtn" class="btn primary">Translate</button>
+                        </div>
+
+                        <textarea id="islTranslatedOutput" readonly placeholder="Translated text will appear here..."
+                            style="height: 80px;"></textarea>
+                    </div>
+
+                    <div class="primary-actions">
+                        <button id="islSpeakBtn" class="btn secondary large">
+                            <span class="btn-icon">🔊</span> Speak Output
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="static/script.js?v=6"></script>
+</body>
+
+</html>

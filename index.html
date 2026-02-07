@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-Recognition | SignBridge</title>
+    <link rel="stylesheet" href="static/style.css?v=5">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Mobile Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Left Sidebar -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h1 class="sidebar-logo">SignBridge</h1>
+            <p class="sidebar-tagline">Bridging Silence & Speech</p>
+            <button class="sidebar-close" id="sidebarClose">✕</button>
+        </div>
+
+        <ul class="nav-menu">
+            <li class="nav-item">
+                <a href="index.html" class="nav-link active">
+                    <span class="nav-icon">📷</span>
+                    <span class="nav-text">Sign-Recognition</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="isl_keyboard.html" class="nav-link">
+                    <span class="nav-icon">⌨️</span>
+                    <span class="nav-text">ISL Keyboard</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="text_to_isl.html" class="nav-link">
+                    <span class="nav-icon">✍️</span>
+                    <span class="nav-text">Text/Speech To Sign</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="history.html" class="nav-link">
+                    <span class="nav-icon">📝</span>
+                    <span class="nav-text">History</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="tutorial.html" class="nav-link">
+                    <span class="nav-icon">📚</span>
+                    <span class="nav-text">Tutorial</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+        <header class="page-header">
+            <button class="hamburger-btn" id="hamburgerBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="header-content">
+                <h1 class="page-title">Sign-Recognition</h1>
+                <p class="page-subtitle">Translate Indian Sign Language gestures to text and speech</p>
+            </div>
+        </header>
+
+        <main class="page-content">
+            <div class="content-card">
+                <div class="video-container">
+                    <div class="video-placeholder" id="webcam-placeholder">
+                        <div class="placeholder-content">
+                            <span class="icon">📷</span>
+                            <p>Webcam Feed</p>
+                            <p class="hint">Click "Start Camera" to begin</p>
+                        </div>
+                        <video id="webcam-video" class="hidden" autoplay playsinline></video>
+                        <canvas id="webcam-canvas" class="hidden"></canvas>
+                    </div>
+                </div>
+
+                <div class="controls-section">
+                    <div class="output-group">
+                        <label for="detectedWord">Detected Word</label>
+                        <input type="text" id="detectedWord" readonly placeholder="Waiting for gesture...">
+                    </div>
+
+                    <div class="output-group">
+                        <label for="storedSentence">Formed Sentence</label>
+                        <textarea id="storedSentence" readonly
+                            placeholder="Your sentence will appear here..."></textarea>
+
+                        <div class="action-buttons">
+                            <button id="clearBtn" class="btn primary">Clear</button>
+                            <button id="backspaceBtn" class="btn primary">Backspace ⌫</button>
+                        </div>
+                    </div>
+
+                    <div class="output-group">
+                        <label>Language Translation</label>
+                        <div style="display: flex; gap: 10px; margin-bottom: 10px;">
+                            <select id="languageSelect"
+                                style="flex: 1; padding: 10px; border-radius: 8px; border: 2px solid #e2e8f0; font-size: 1rem;">
+                                <option value="en">English (Default)</option>
+                                <option value="hi">Hindi (हिंदी)</option>
+                            </select>
+                            <button id="btn-translate" class="btn primary">Translate</button>
+                        </div>
+
+                        <textarea id="translatedOutput" readonly placeholder="Translated text will appear here..."
+                            style="height: 80px;"></textarea>
+                    </div>
+
+                    <div class="primary-actions">
+                        <button id="btn-start-camera" class="btn primary large">
+                            <span class="btn-icon">📷</span> Start Camera
+                        </button>
+                        <button id="btn-speak-output" class="btn secondary large">
+                            <span class="btn-icon">🔊</span> Speak Output
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="static/script.js?v=6"></script>
+</body>
+
+</html>
